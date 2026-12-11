@@ -14269,6 +14269,11 @@
 		"art_crop": "https://cards.scryfall.io/art_crop/front/e/6/e61ae0e2-8170-453e-93dd-f8ee82290677.jpg?1783926966",
 		"artist": "Eric Deschamps"
 	},
+	"Esper Sojourners": {
+		"normal": "https://cards.scryfall.io/normal/front/8/9/896d502a-d9c3-4101-92af-a8c9d945f47b.jpg?1783942417",
+		"art_crop": "https://cards.scryfall.io/art_crop/front/8/9/896d502a-d9c3-4101-92af-a8c9d945f47b.jpg?1783942417",
+		"artist": "John Avon"
+	},
 	"Espers to Magicite": {
 		"normal": "https://cards.scryfall.io/normal/front/f/0/f02cfc75-d0da-403f-835f-9a614e5ed836.jpg?1783906336",
 		"art_crop": "https://cards.scryfall.io/art_crop/front/f/0/f02cfc75-d0da-403f-835f-9a614e5ed836.jpg?1783906336",
@@ -27058,6 +27063,11 @@
 		"normal": "https://cards.scryfall.io/normal/front/3/f/3f2d6a21-ea77-484b-9e3a-1bd49806f907.jpg?1783923144",
 		"art_crop": "https://cards.scryfall.io/art_crop/front/3/f/3f2d6a21-ea77-484b-9e3a-1bd49806f907.jpg?1783923144",
 		"artist": "Inka Schulz"
+	},
+	"Make It So": {
+		"normal": "https://cards.scryfall.io/normal/front/7/1/7149df19-4833-47ca-8add-b897f55b930c.jpg?1793013541",
+		"art_crop": "https://cards.scryfall.io/art_crop/front/7/1/7149df19-4833-47ca-8add-b897f55b930c.jpg?1793013541",
+		"artist": "Javier Charro"
 	},
 	"Make Your Move": {
 		"normal": "https://cards.scryfall.io/normal/front/7/3/73475d29-2673-4614-86d3-404232426aa8.jpg?1783912922",
@@ -48843,6 +48853,11 @@
 		"normal": "https://cards.scryfall.io/normal/front/d/0/d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2.jpg?1783911232",
 		"art_crop": "https://cards.scryfall.io/art_crop/front/d/0/d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2.jpg?1783911232",
 		"artist": "Piotr Dura"
+	},
+	"Twitch": {
+		"normal": "https://cards.scryfall.io/normal/front/c/b/cba021eb-3d8b-41bf-aec4-af211e0860ad.jpg?1783946647",
+		"art_crop": "https://cards.scryfall.io/art_crop/front/c/b/cba021eb-3d8b-41bf-aec4-af211e0860ad.jpg?1783946647",
+		"artist": "DiTerlizzi"
 	},
 	"Twitching Doll": {
 		"normal": "https://cards.scryfall.io/normal/front/4/1/416c025b-e40e-4d95-a774-ba3961f43808.jpg?1783909449",
